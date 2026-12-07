@@ -6,7 +6,7 @@ By Graham and Aiden
 
 ## Overview
 
-This is a basic replication of the game Simon Says on an Arduino Uno. It is a two input version in which the Arduino will output a sequence of blinking lights then you, the player presses the buttons in the same sequence.
+This is a basic replication of the game Simon Says on an Arduino Uno. It is a two input version in which the Arduino will output a sequence of blinking lights then you, the player, presses the buttons in the same sequence.
 
 The game adds more inputs to each subsequent sequence each time you win a round.
 
@@ -45,7 +45,7 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
 ## How to Play 
 1. Assemble the circuit as shown below, or refer to TinkerCAD simulation
 2. Upload and run the code to your Arduino Uno through the Arduino IDE
-3. Press both buttons simultaneously to begin
+3. Press both buttons simultaneously, a countdown will start and the game will begin
 4. Gameplay Loop:
    - The LEDs will flash in a random pattern, and it is your job to remember the order that they lit up in
      - The length of the sequence will start at 1 and increase as you progress through the levels
@@ -54,6 +54,10 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
      - If the LEDS are pressed in an incorrect order, a sound will be made and the game will restart 
  
 If you find the game to easy try you can change the constants at the start of the file. Line 12 controls the max sequence size and modifying will add more levels, and the constants below that can be used to shorten the led pulse rate. Experiment and have fun!
+
+## Circuit Assembly
+<img width="4032" height="3024" alt="IMG_1184" src="https://github.com/user-attachments/assets/43e064ca-be6a-461f-af8a-f427474f5415" />
+
 
 ## Functions 
 - configureHardware()
@@ -71,21 +75,26 @@ If you find the game to easy try you can change the constants at the start of th
 - readPlayerInput()
   - Reads and identifies player button presses.
 
-- printSequenceLine()	Displays the generated sequence in the Serial Monitor.
+- printSequenceLine()
+   - Displays the generated sequence in the Serial Monitor.
 
-- playSequence()	Displays the current sequence using LEDs and sounds.
+- playSequence()
+   - Displays the current sequence using LEDs and sounds.
 
-- evaluatePlayerRound()	Checks whether the player's input matches the sequence.
+- evaluatePlayerRound()
+   - Checks whether the player's input matches the sequence.
 
-- handleGameOver()	Displays the game-over feedback.
+- handleGameOver()
+   - Displays the game-over feedback.
 
-- playSimonSaysSession()	Controls the overall game progression.
+- playSimonSaysSession()
+   - Controls the overall game progression.
 
 
 ## Possible Improvements 
 
--Adding 4 LED's to make it a proper Simon says game. 
+- Adding 4 LED's to make it a proper Simon says game. 
 
--Getting it to play a little song instead of just tones 
+- Getting it to play a little song instead of just tones 
 
-
+- Adding a simple time limit to limit how long the player has to react

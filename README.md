@@ -52,6 +52,10 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
    - Press the buttons corresponding to each LED in the order they were pressed
      - If the correct sequence is pressed, a sound is made and the same sequence will flash with an extra flash at the end, as to increase the length of the sequence by 1 each level
      - If the LEDS are pressed in an incorrect order, a sound will be made and the game will restart 
+
+As you progress through the game, you will see text in the Serial Monitor printing the pattern, and the buttons inputed.
+<img width="492" height="561" alt="image" src="https://github.com/user-attachments/assets/527e66c0-e818-4826-8b80-431d7fdccae7" />
+
  
 If you find the game to easy try you can change the constants at the start of the file. Line 12 controls the max sequence size and modifying will add more levels, and the constants below that can be used to shorten the led pulse rate. Experiment and have fun!
 

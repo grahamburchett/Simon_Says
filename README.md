@@ -30,7 +30,7 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
 - 1 Piezo Electric Buzzer 
 - 13 Jumpe-Wires
 
-| Pin-connections |
+| Pin | connections |
 |:---|---:|
 | Left LED | -13 |
 | Right LED | 12 |

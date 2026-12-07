@@ -1,9 +1,12 @@
 # Simon_Says
+**Comp120 Poject 2**
+By Graham and Aiden
+## Overview
 
 This is our two input Simon says game, the Arduino will output a sequence of blinking lights then you the player presses the buttons in the same sequence.
 The game adds more inputs to each subsequent sequence each time you win a round.
 
-Tinkercad sim
+#### Tinkercad Simulation
 https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?sharecode=GKQFjALNSe1bd5PRH9_QLvlSMbHzMSpT6qP59EWEdAI 
 
 
@@ -23,12 +26,13 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
 - 1 Piezo Electric Buzzer 
 - 13 Jumpe-Wires
 
-Pin-connections 
-Left LED -13
-Right LED 12
-Piezo 8 
-Left Button 5 
-Right Button 2
+| Pin-connections |
+|:---|---:|
+| Left LED | -13 |
+| Right LED | 12 |
+| Piezo | 8 | 
+| Left Button | 5 | 
+| Right Button | 2 |
 
 ## How to Play 
 
@@ -37,32 +41,32 @@ when a sequence of lights and tones go off try to remember it, after the sequenc
 If you find the game to easy try messing with the constants at the start of the file, line 12 can add more levels and the constants just bellow that can be used to shorten the led pulse rate.
 Getting the sequence correct lets you move on to the next level, but be careful! any wrong move will send you right back to the beginning 
 
-  Functions 
-configureHardware()	Configures the LEDs, buttons, and buzzer.
+## Functions 
+- configureHardware()	Configures the LEDs, buttons, and buzzer.
 
-runCountdown()	Plays the three-second countdown.
+- runCountdown()	Plays the three-second countdown.
 
-pulseIndicator()	Activates one LED and its corresponding buzzer tone.
+- pulseIndicator()	Activates one LED and its corresponding buzzer tone.
 
-pulseBothIndicators()	Activates both LEDs and the buzzer.
+- pulseBothIndicators()	Activates both LEDs and the buzzer.
 
-readPlayerInput()	Reads and identifies player button presses.
+- readPlayerInput()	Reads and identifies player button presses.
 
-printSequenceLine()	Displays the generated sequence in the Serial Monitor.
+- printSequenceLine()	Displays the generated sequence in the Serial Monitor.
 
-playSequence()	Displays the current sequence using LEDs and sounds.
+- playSequence()	Displays the current sequence using LEDs and sounds.
 
-evaluatePlayerRound()	Checks whether the player's input matches the sequence.
+- evaluatePlayerRound()	Checks whether the player's input matches the sequence.
 
-handleGameOver()	Displays the game-over feedback.
+- handleGameOver()	Displays the game-over feedback.
 
-playSimonSaysSession()	Controls the overall game progression.
+- playSimonSaysSession()	Controls the overall game progression.
 
 
-possible improvements 
+## Possible Improvements 
 
 -Adding 4 LED's to make it a proper Simon says game. 
 
 -Getting it to play a little song instead of just tones 
 
-This project was done by graham and Aiden 
+

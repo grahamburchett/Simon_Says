@@ -7,22 +7,21 @@ Tinkercad sim
 https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?sharecode=GKQFjALNSe1bd5PRH9_QLvlSMbHzMSpT6qP59EWEdAI 
 
 
-Some Unique Features 
+### Some Unique Features 
 -Customizable max level by changing the const on line 12
 -Buzzer beeps whenever an input is detected or an output is given 
 -We have a countdown sequence for starting the game so you are not surprised by the game starting.
 
 ## Components Used 
-1 Arduino Uno 
-1 Breadboard 
-2 Pushbuttons 
-1 Green LED
-1 Red LED
-2 330 OHM Resistors
-2 1k OHN Resistors 
-1 Piezo Electric Buzzer 
-13 Jumpe-Wires
-3 Cans of diet orange crush (optional but highly recommended) 
+- 1 Arduino Uno 
+- 1 Breadboard 
+- 2 Pushbuttons 
+- 1 Green LED
+- 1 Red LED
+- 2 330 OHM Resistors
+- 2 1k OHN Resistors 
+- 1 Piezo Electric Buzzer 
+- 13 Jumpe-Wires
 
 Pin-connections 
 Left LED -13
@@ -31,7 +30,7 @@ Piezo 8
 Left Button 5 
 Right Button 2
 
-How to Play 
+## How to Play 
 
 Upload the code to the circuit and listen to the countdown, 
 when a sequence of lights and tones go off try to remember it, after the sequence has played its your Job to repeat that sequence to the best of your ability. 

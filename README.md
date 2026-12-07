@@ -54,6 +54,7 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
      - If the LEDS are pressed in an incorrect order, a sound will be made and the game will restart 
 
 As you progress through the game, you will see text in the Serial Monitor printing the pattern, and the buttons inputed.
+
 <img width="492" height="561" alt="image" src="https://github.com/user-attachments/assets/527e66c0-e818-4826-8b80-431d7fdccae7" />
 
  
